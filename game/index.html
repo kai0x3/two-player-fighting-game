@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14101f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: sans-serif; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #1b1430; cursor: pointer; }
+  #hint { color: #b9aecf; text-align: center; font-size: 13px; padding: 8px 12px; line-height: 1.5; }
+  #hint b { color: #ffd166; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint"><b>Ember Clash</b> — P1: A/D move · W jump · S block · F light · G heavy · H special · R dash &nbsp;|&nbsp; P2: Arrow keys · , light · . heavy · / special · Right Shift dash. Click START, pick fighters, arena and mode, then fight. Best of 3 rounds, 60 seconds each.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
